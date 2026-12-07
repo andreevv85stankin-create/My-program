@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  heart-disease-app:
+    build: .
+    container_name: heart_disease_app
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    restart: unless-stopped
